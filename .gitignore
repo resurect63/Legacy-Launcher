@@ -1,9 +1,0 @@
-node_modules/
-.next/
-.env
-.env.*
-*.log
-.DS_Store
-index-before-*.html
-index-original.html
-style-original.css
